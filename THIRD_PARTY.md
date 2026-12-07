@@ -58,7 +58,7 @@ Diese Pakete werden nicht in die Binary eingebaut.
 
 | Modul | Version | Lizenz | Zweck |
 |---|---|---|---|
-| [github.com/onsi/ginkgo/v2](https://github.com/onsi/ginkgo) | v2.34.0 | MIT | BDD-Test-Framework |
+| [github.com/onsi/ginkgo/v2](https://github.com/onsi/ginkgo) | v2.35.0 | MIT | BDD-Test-Framework |
 | [github.com/onsi/gomega](https://github.com/onsi/gomega) | v1.44.0 | MIT | Matcher für Tests |
 
 ## Externe Datenquellen
